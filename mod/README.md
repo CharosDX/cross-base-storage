@@ -9,7 +9,7 @@ Stone in one base and wood in another? Build and craft with both, in every base,
 - **Crafting:** workbenches and the crafting menu use the magic chests of all your bases.
 - **Station queues:** the +1 and +10 buttons of production stations fill the queue from the magic chests of all your bases.
 
-Materials come from your inventory first, then from the magic chests. The base you are in always comes first, other bases only fill up what is missing.
+Building materials come from your inventory first, then from the magic chests. The base you are in always comes first, other bases only fill up what is missing.
 
 ## What counts
 
@@ -34,8 +34,8 @@ Already using another mod with a dinput8.dll?
 
 On the first start the mod creates `mods\cross-base-storage\native\cross-base-storage.ini`. Restart the game after changing it.
 
-- `inventory_first=1` (default): materials come from your inventory first, then from the magic chests.
-- `inventory_first=0`: magic chests first, then your inventory, like the base game when building.
+- `inventory_first=1` (default): building materials come from your inventory first, then from the magic chests.
+- `inventory_first=0`: magic chests first, then your inventory, like the base game.
 
 ## Co-op
 
@@ -58,7 +58,8 @@ Materials from other bases don't show up?
 
 ## Changelog
 
-- **1.1.0:** Materials now come from your inventory first, then from the magic chests. Can be switched back in `cross-base-storage.ini`.
+- **1.1.1:** Updated for the latest game update.
+- **1.1.0:** Building materials now come from your inventory first, then from the magic chests. Can be switched back in `cross-base-storage.ini`.
 - **1.0.0:** Out of beta. Tested in single player and co-op, no gameplay changes.
 - **0.9.1:** Safer memory handling and version details in the DLL files.
 - **0.9.0:** First release (Beta).

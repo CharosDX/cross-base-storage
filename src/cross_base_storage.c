@@ -35,10 +35,10 @@ static const char LOOKUP_FUNCTION_PATTERN[] =
 static const char COMPONENT_FUNCTION_PATTERN[] =
     "48 89 5C 24 08 48 89 74 24 10 57 48 83 EC 20 48 8D BA ?? ?? ?? ?? 44 89 44 24 40 48 8B F1 48 8D 54 24 40 "
     "48 8B 0F 41 8B D9 48 81 C1 88 00 00 00";
-// Calls of the stock function in the building tool and in the material consumption.
-static const char BUILD_TOOL_CALL_PATTERN[] =
-    "F3 0F 11 85 ?? ?? ?? ?? 48 8D 95 ?? ?? ?? ?? 48 8D 8D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 8B 85";
-#define BUILD_TOOL_CALL_OFFSET 22
+// Calls of the stock function in the building tool and in the material consumption. The building tool pattern starts at
+// the call: the compiler orders the argument setup before it differently from build to build.
+static const char BUILD_TOOL_CALL_PATTERN[] = "E8 ?? ?? ?? ?? 48 8B 85 ?? ?? 00 00 48 8B 95 ?? ?? 00 00 48 89 44 24 40";
+#define BUILD_TOOL_CALL_OFFSET 0
 static const char CONSUME_CALL_PATTERN[] =
     "4C 89 AC 24 80 00 00 00 F2 0F 11 44 24 30 E8 ?? ?? ?? ?? 49 8B 4F 08";
 #define CONSUME_CALL_OFFSET 14
